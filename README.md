@@ -18,7 +18,3 @@ SipCalcs helps you check the calories, sugar, caffeine and other nutrition value
 4. Review the updated nutrition totals, then add the item to your order summary if you are combining several items.
 
 Nutrition values are reference estimates and may differ by country, recipe, store and preparation, so treat them as a guide rather than an exact label.
-
----
-
-SipCalcs is an independent tool and is not affiliated with, endorsed by, or sponsored by Starbucks.
